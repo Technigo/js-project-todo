@@ -1,5 +1,15 @@
+import { GlobalStyle } from "./styles/GlobalStyle"
+import { Header } from "./components/Header"
+import { TaskForm } from "./components/TaskForm"
+import { TaskList } from "./components/TaskList"
+
 export const App = () => {
   return (
-    <h1>React Boilerplate</h1>
+    <>
+      <GlobalStyle />
+      <Header />
+      <TaskForm />
+      <TaskList />
+    </>
   )
 }
