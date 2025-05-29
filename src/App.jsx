@@ -1,5 +1,18 @@
+import TodoList from "./components/TodoList"
+import TodoListCount from "./components/TodoListCount"
+import ClearTodos from "./components/ClearTodos"
+import GlobalStyle from "./styles/GlobalStyle"
+
+
 export const App = () => {
   return (
-    <h1>React Boilerplate</h1>
+    <>
+      <GlobalStyle />
+      <TodoList />
+      <TodoListCount />
+      <ClearTodos />
+
+
+    </>
   )
 }
