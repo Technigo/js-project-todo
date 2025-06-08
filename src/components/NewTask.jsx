@@ -1,10 +1,15 @@
 import React, { useState } from "react";
+import { useNoteStore } from "../store";
 
 const NewTask = () => {
   const [toDo, setToDo] = useState("");
 
+  const { addNewTask } = useNoteStore();
+
   const addToDo = () => {
-    console.log("sending post");
+    if (toDo) {
+      addNewTask(toDo);
+    }
   };
 
   return (

@@ -1,11 +1,14 @@
 import React from "react";
+import { useNoteStore } from "../store";
 
 const StatusBar = () => {
+  const { todos, checkAllTasks, removeAllDoneTasks } = useNoteStore();
+
   return (
     <div>
-      <span>X tasks</span>
-      <button>Complete All</button>
-      <button>Clear Completed</button>
+      <span>{todos.lenght} tasks</span>
+      <button onClick={checkAllTasks}>Complete All</button>
+      <button onClick={removeAllDoneTasks}>Clear Completed</button>
     </div>
   );
 };
