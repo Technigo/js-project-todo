@@ -1,7 +1,8 @@
 import moment from "moment";
 import { create } from "zustand";
+import { persist } from "zustand/middleware";
 
-export const useNoteStore = create((set) => {
+export const useNoteStore = create( persist( (set) => {
   return {
     todos: [
       {
@@ -76,4 +77,7 @@ export const useNoteStore = create((set) => {
         return { todos: newTodos };
       }),
   };
-});
+}, {
+  name: 'todo-tasks'
+}
+));
