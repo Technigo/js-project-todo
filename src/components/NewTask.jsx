@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { useNoteStore } from "../store";
+import "./NewTask.css";
 
 const NewTask = () => {
   const [toDo, setToDo] = useState("");
@@ -10,12 +11,13 @@ const NewTask = () => {
     if (toDo) {
       addNewTask(toDo);
     }
+    setToDo("");
   };
 
   return (
     <form className="toDoBox" onSubmit={(ev) => ev.preventDefault()}>
-      <label>Add you task!</label>
-      <textarea
+      <p>Add you task!</p>
+      <input
         className="toDoArea"
         type="text"
         value={toDo}

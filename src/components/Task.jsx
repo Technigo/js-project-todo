@@ -2,6 +2,8 @@ import React from "react";
 import { useNoteStore } from "../store";
 import moment from "moment";
 
+import "./Task.css";
+
 const Task = ({ todo }) => {
   const { toggleChecked, removeTask } = useNoteStore();
 
@@ -10,21 +12,26 @@ const Task = ({ todo }) => {
   };
 
   return (
-    <div>
-      <span>{todo.text}</span>
-      <input
-        type="checkbox"
-        checked={todo.checked}
-        onChange={() => toggle(todo)}
-      />
-      <span>{moment(todo.date).fromNow()}</span>
-      <button
-        onClick={() => {
-          removeTask(todo.text, todo.date);
-        }}
-      >
-        Remove
-      </button>
+    <div className={todo.checked ? "taskBox taskDone" : "taskBox"}>
+      <div className="taskMain">
+        <span>{todo.text}</span>
+        <input
+          type="checkbox"
+          checked={todo.checked}
+          onChange={() => toggle(todo)}
+        />
+      </div>
+      <div className="taskDetails">
+        <span>{moment(todo.date).fromNow()}</span>
+        <button
+          className="removeButton"
+          onClick={() => {
+            removeTask(todo.text, todo.date);
+          }}
+        >
+          Remove
+        </button>
+      </div>
     </div>
   );
 };

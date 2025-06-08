@@ -1,0 +1,33 @@
+.taskBox {
+  border: 1px solid black;
+  background-color: #74cd07;
+  box-shadow: 0.25rem 0.25rem rgba(12, 23, 14, 0.388);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: space-around;
+}
+
+.taskDone {
+  background-color: #c5c3c1;
+}
+
+.taskDetails {
+  background-color: rgba(112, 82, 41, 0.363);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.taskMain {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 0.1rem 0.2rem;
+}
+
+.removeButton {
+  border-radius: 5px;
+  padding: 2px;
+  background-color: #b0d790;
+}
