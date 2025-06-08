@@ -9,6 +9,11 @@ export const useNoteStore = create((set) => {
         date: moment.now(),
         checked: false,
       },
+      {
+        text: "test2",
+        date: moment.now(),
+        checked: true,
+      },
     ],
     addNewTask: (newTodo) =>
       set((state) => {
@@ -19,7 +24,8 @@ export const useNoteStore = create((set) => {
     removeTask: (todotext, date) =>
       set((state) => {
         const newTodos = [];
-        for (const todo in state.todos) {
+        for (const index in state.todos) {
+          const todo = state.todos[index];
           if (todotext === todo.text && date === todo.date) {
             // skip
           } else {
@@ -31,7 +37,8 @@ export const useNoteStore = create((set) => {
     toggleChecked: (todotext, date) =>
       set((state) => {
         const newTodos = [];
-        for (const todo in state.todos) {
+        for (const index in state.todos) {
+          const todo = state.todos[index];
           if (todotext === todo.text && date === todo.date) {
             newTodos.push({
               text: todo.text,
@@ -47,7 +54,8 @@ export const useNoteStore = create((set) => {
     checkAllTasks: () =>
       set((state) => {
         const newTodos = [];
-        for (const todo in state.todos) {
+        for (const index in state.todos) {
+          const todo = state.todos[index];
           newTodos.push({
             text: todo.text,
             date: todo.date,
@@ -59,7 +67,8 @@ export const useNoteStore = create((set) => {
     removeAllDoneTasks: () =>
       set((state) => {
         const newTodos = [];
-        for (const todo in state.todos) {
+        for (const index in state.todos) {
+          const todo = state.todos[index];
           if (todo.checked === false) {
             newTodos.push(todo);
           }
