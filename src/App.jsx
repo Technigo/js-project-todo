@@ -1,5 +1,13 @@
+import NewTask from "./components/NewTask";
+import StatusBar from "./components/StatusBar";
+import TaskList from "./components/TaskList";
+
 export const App = () => {
   return (
-    <h1>React Boilerplate</h1>
-  )
-}
+    <div>
+      <NewTask />
+      <StatusBar />
+      <TaskList />
+    </div>
+  );
+};
