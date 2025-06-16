@@ -7,6 +7,7 @@ export default function TaskList({
   onCompleteAll,
   setDarkMode,
   darkMode,
+  projects,
 }) {
   if (tasks.length === 0) {
     return (
@@ -17,6 +18,14 @@ export default function TaskList({
   }
 
   const allCompleted = tasks.every((task) => task.completed);
+
+  // Group tasks by projectId
+  const groupedTasks = tasks.reduce((groups, task) => {
+    const key = task.projectId || "none";
+    if (!groups[key]) groups[key] = [];
+    groups[key].push(task);
+    return groups;
+  }, {});
 
   return (
     <div className="bg-white dark:bg-gray-800 text-black dark:text-white p-4 rounded shadow-md w-full max-w-2xl mx-auto transition-colors">
