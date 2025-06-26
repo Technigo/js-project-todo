@@ -1,5 +1,14 @@
+import AppLayout from "./components/AppLayout"
+import Dashboard from "./components/Dashboard"
+import { Tabs } from "./components/Tabs"
+import { TaskForm } from "./components/TaskForm"
+
 export const App = () => {
   return (
-    <h1>React Boilerplate</h1>
+    <AppLayout>
+        <TaskForm />
+        <Tabs />
+        <Dashboard />
+      </AppLayout>
   )
 }
