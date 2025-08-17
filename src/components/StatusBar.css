@@ -1,0 +1,17 @@
+.statusBar {
+  border: 1px solid black;
+  background-color: #b9b8b4;
+  box-shadow: 0.25rem 0.25rem rgba(12, 23, 14, 0.388);
+  display: flex;
+  flex-direction: row;
+  padding: 1rem;
+  margin: 1rem;
+  gap: 10px;
+  justify-content: space-around;
+}
+
+.actionButton {
+  border-radius: 5px;
+  padding: 2px;
+  background-color: #2febe5;
+}
