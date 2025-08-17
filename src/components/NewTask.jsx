@@ -16,9 +16,10 @@ const NewTask = () => {
 
   return (
     <form className="toDoBox" onSubmit={(ev) => ev.preventDefault()}>
-      <p>Add you task!</p>
+      <label htmlFor="toDoArea">Add your task!</label>
       <input
         className="toDoArea"
+        id="toDoArea"
         type="text"
         value={toDo}
         onChange={(ev) => setToDo(ev.target.value)}

@@ -15,11 +15,13 @@ const Task = ({ todo }) => {
     <div className={todo.checked ? "taskBox taskDone" : "taskBox"}>
       <div className="taskMain">
         <span>{todo.text}</span>
-        <input
-          type="checkbox"
-          checked={todo.checked}
-          onChange={() => toggle(todo)}
-        />
+        <label>Done
+          <input
+            type="checkbox"
+            checked={todo.checked}
+            onChange={() => toggle(todo)}
+          />
+        </label>
       </div>
       <div className="taskDetails">
         <span>{moment(todo.date).fromNow()}</span>
