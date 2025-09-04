@@ -1,5 +1,14 @@
-export const App = () => {
+import React from "react";
+import ToDo from "./components/ToDo.jsx";
+import GlobalStyle from "./styling/GlobalStyle.jsx";
+
+const App = () => {
   return (
-    <h1>React Boilerplate</h1>
-  )
-}
+    <>
+      <GlobalStyle />
+      <ToDo />
+    </>
+  );
+};
+
+export default App;
