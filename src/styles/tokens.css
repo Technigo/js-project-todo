@@ -1,0 +1,100 @@
+:root {
+  /* Colors */
+  --ds-color-bg: #f5f6f8;
+  --ds-color-surface: #ffffff;
+  --ds-color-surface-2: #f3f4f6;
+  --ds-color-surface-3: #eef0f3;
+  --ds-color-border: #e5e7eb;
+  --ds-color-border-strong: #d1d5db;
+
+  --ds-color-text: #111827;
+  --ds-color-text-muted: #6b7280;
+  --ds-color-text-subtle: #9ca3af;
+
+  /* Brand / actions (yellow from screenshots) */
+  --ds-color-primary: #f4c542;
+  --ds-color-primary-hover: #e6b838;
+  --ds-color-primary-pressed: #d7aa2f;
+  --ds-color-primary-contrast: #111827;
+
+  --ds-color-focus: #3b82f6;
+
+  /* Pastel category colors (lists/tags/events) */
+  --ds-color-pastel-blue: #cfeef4;
+  --ds-color-pastel-pink: #ffd9df;
+  --ds-color-pastel-yellow: #fff0b0;
+  --ds-color-pastel-teal: #c9f2e7;
+  --ds-color-pastel-orange: #ffd9b0;
+
+  --ds-color-danger: #ef4444;
+
+  /* Typography */
+  --ds-font-size-12: 12px;
+  --ds-font-size-14: 14px;
+  --ds-font-size-16: 16px;
+  --ds-font-size-20: 20px;
+  --ds-font-size-24: 24px;
+  --ds-font-size-32: 32px;
+  --ds-font-size-44: 44px;
+
+  --ds-font-weight-regular: 400;
+  --ds-font-weight-medium: 500;
+  --ds-font-weight-semibold: 600;
+  --ds-font-weight-bold: 700;
+
+  --ds-line-height-tight: 1.15;
+  --ds-line-height-normal: 1.4;
+  --ds-line-height-relaxed: 1.6;
+
+  /* Spacing */
+  --ds-space-2: 2px;
+  --ds-space-4: 4px;
+  --ds-space-6: 6px;
+  --ds-space-8: 8px;
+  --ds-space-10: 10px;
+  --ds-space-12: 12px;
+  --ds-space-16: 16px;
+  --ds-space-20: 20px;
+  --ds-space-24: 24px;
+  --ds-space-32: 32px;
+  --ds-space-40: 40px;
+
+  /* Radius */
+  --ds-radius-8: 8px;
+  --ds-radius-10: 10px;
+  --ds-radius-12: 12px;
+  --ds-radius-16: 16px;
+  --ds-radius-20: 20px;
+
+  /* Shadows */
+  --ds-shadow-sm: 0 1px 2px rgba(17, 24, 39, 0.06);
+  --ds-shadow-md: 0 8px 24px rgba(17, 24, 39, 0.08);
+
+  /* Layout */
+  --ds-sidebar-width: 300px;
+  --ds-content-max-width: 1180px;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --ds-color-bg: #0b0f14;
+  --ds-color-surface: #0f172a;
+  --ds-color-surface-2: #111c33;
+  --ds-color-surface-3: #172554;
+
+  --ds-color-border: rgba(255, 255, 255, 0.12);
+  --ds-color-border-strong: rgba(255, 255, 255, 0.18);
+
+  --ds-color-text: #f9fafb;
+  --ds-color-text-muted: rgba(249, 250, 251, 0.72);
+  --ds-color-text-subtle: rgba(249, 250, 251, 0.52);
+
+  --ds-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --ds-shadow-md: 0 14px 40px rgba(0, 0, 0, 0.5);
+
+  /* Keep the brand yellow readable on dark */
+  --ds-color-primary-contrast: #0b0f14;
+}
+
+
