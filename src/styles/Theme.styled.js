@@ -17,7 +17,8 @@ export const theme = {
       hoverBg: "#D9D9D9",
       activeHoverBg: "#45B0FF",
       shadow: "rgba(64, 64, 64, 0.29)",
-      border: "#D9D9D9"
+      border: "#D9D9D9",
+      overdue: "#cb2121"
     }
   },
   media: {

@@ -8,11 +8,10 @@ export const TaskDeadline = ({ deadline, children }) => {
   return(
     <>
     <StyledParagraph $isOverDue={isOverDue}><i>Deadline: {children}</i></StyledParagraph>
-    <p>{isOverDue}</p>
     </>
   );
 }
 
 const StyledParagraph = styled.p`
-  color: ${props => props.$isOverDue ? "#cb2121" : props => props.theme.colors.main.secondaryText};
+  color: ${props => props.$isOverDue ? props => props.theme.colors.button.overdue : props => props.theme.colors.main.secondaryText};
 `;
