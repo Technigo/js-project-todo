@@ -1,5 +1,16 @@
+import { ThemeProvider } from 'styled-components';
+import { theme } from './styles/Theme.styled';
+import { GlobalStyle } from './styles/GlobalStyles';
+import { TaskOverviewPage } from './pages/TaskOverviewPage';
+
+
 export const App = () => {
   return (
-    <h1>React Boilerplate</h1>
+    <>
+      <ThemeProvider theme={theme}>
+      <GlobalStyle />
+        <TaskOverviewPage />
+      </ThemeProvider>
+    </>
   )
 }
