@@ -1,4 +1,6 @@
 import { useState } from "react"
+import DatePicker from "react-datepicker"
+import "react-datepicker/dist/react-datepicker.css"
 import { useTodoStore } from "../stores/todoStore"
 
 export const TodoForm = ({ onClose }) => {
@@ -6,7 +8,8 @@ export const TodoForm = ({ onClose }) => {
 
   const [text, setText] = useState("")
   const [category, setCategory] = useState("General")
-  const [dueDate, setDueDate] = useState("")
+  const [dueDate, setDueDate] = useState(null)
+
 
   const handleSubmit = (e) => {
     e.preventDefault()
@@ -56,12 +59,24 @@ export const TodoForm = ({ onClose }) => {
           <option>Family</option>
         </select>
 
-        <input
-          type="date"
-          value={dueDate}
-          onChange={(e) => setDueDate(e.target.value)}
-          className="border rounded px-2 py-2"
-        />
+        <div className="flex-1">
+          <DatePicker
+            selected={dueDate}
+            onChange={(date) => setDueDate(date)}
+            dateFormat="yyyy-MM-dd"
+            placeholderText="åååå-mm-dd"
+            className="
+              w-full
+              border
+              rounded
+              px-2 py-2
+              bg-white text-gray-900
+              dark:bg-blue-900 dark:text-gray-100 dark:border-gray-100
+              focus:outline-none
+              focus:ring-2 focus:ring-blue-500
+            "
+          />
+        </div>
       </div>
 
       <div className="flex justify-end gap-2">
