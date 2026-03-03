@@ -1,5 +1,12 @@
-export const App = () => {
+import Todo from './Todo.jsx';
+import "./App.css";
+
+function App() {
   return (
-    <h1>React Boilerplate</h1>
-  )
+    <div className="App">
+      <Todo />
+    </div>
+  );
 }
+
+export default App;

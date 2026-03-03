@@ -1,0 +1,12 @@
+
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+@media (min-width: 640px) {
+  body {
+    padding: 40px;
+  }
+}
