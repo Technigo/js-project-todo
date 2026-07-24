@@ -23,7 +23,7 @@ export const MainCard = () => {
     <main className="bg-zinc-900 text-white flex flex-col px-[20px] py-[40px] w-full">
       <section className="w-full">
         <p className="text-sm md:text-2xl text-zinc-400">{formattedDate}</p>
-        <h1 className="text-3xl md:text-7xl font-bold">{dayName}</h1>
+        <h1 className="text-3xl md:text-7xl font-bold mb-2">{dayName}</h1>
         <p className="text-sm md:text-2xl text-zinc-400">
           Amount of tasks: {taskCount}
         </p>
